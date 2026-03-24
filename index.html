@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Code Portfolio | LinkedIn Style</title>
+  <meta
+    name="description"
+    content="A LinkedIn-style developer portfolio with projects, experience, and code highlights."
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container nav">
+      <a class="brand" href="#top">LinkedCode</a>
+      <nav class="menu" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button id="themeToggle" class="theme-btn" type="button" aria-label="Toggle dark mode">
+        Toggle Theme
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-profile">
+          <div class="avatar" aria-hidden="true">MK</div>
+          <h1>Mohamed Karim</h1>
+          <p class="headline">Full-Stack Developer | JavaScript, TypeScript, React, Node.js</p>
+          <p class="location">Cairo, Egypt - Open to remote opportunities</p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#contact">Connect</a>
+            <a class="btn secondary" href="#projects">View Work</a>
+          </div>
+        </div>
+        <div class="hero-stats" aria-label="Portfolio statistics">
+          <article>
+            <h2 id="projectCount">0</h2>
+            <p>Projects</p>
+          </article>
+          <article>
+            <h2>4+</h2>
+            <p>Years Experience</p>
+          </article>
+          <article>
+            <h2>12</h2>
+            <p>Tech Skills</p>
+          </article>
+          <article>
+            <h2>98%</h2>
+            <p>Client Satisfaction</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container card">
+        <h2>About</h2>
+        <p>
+          I build fast, accessible, and maintainable web products. This portfolio is designed in a
+          LinkedIn-inspired style to showcase experience, projects, and code results in one place.
+        </p>
+      </div>
+    </section>
+
+    <section id="experience" class="section">
+      <div class="container card">
+        <h2>Experience</h2>
+        <div class="timeline">
+          <article>
+            <h3>Senior Frontend Developer - NovaApps</h3>
+            <span>2023 - Present</span>
+            <p>Led migration to TypeScript and improved frontend build performance by 37%.</p>
+          </article>
+          <article>
+            <h3>Full-Stack Developer - DevGrid</h3>
+            <span>2021 - 2023</span>
+            <p>Built APIs and dashboards used by 35k+ users with Node.js, React, and PostgreSQL.</p>
+          </article>
+          <article>
+            <h3>Junior Developer - Freelance</h3>
+            <span>2019 - 2021</span>
+            <p>Delivered websites and portfolio solutions for startups and professionals.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="container card">
+        <div class="section-header">
+          <h2>Featured Projects</h2>
+          <div class="filters" role="group" aria-label="Project filters">
+            <button class="filter-btn active" data-filter="all" type="button">All</button>
+            <button class="filter-btn" data-filter="frontend" type="button">Frontend</button>
+            <button class="filter-btn" data-filter="backend" type="button">Backend</button>
+            <button class="filter-btn" data-filter="fullstack" type="button">Full Stack</button>
+          </div>
+        </div>
+        <div class="project-grid">
+          <article class="project-card" data-category="fullstack">
+            <h3>Hiring Tracker Platform</h3>
+            <p>Kanban-style job tracking app with role-based auth and analytics.</p>
+            <pre><code>const score = applicants
+  .filter(a => a.stage === "Interview")
+  .map(a => a.rating)
+  .reduce((a, b) => a + b, 0);</code></pre>
+            <p class="stack">React, Node.js, MongoDB</p>
+          </article>
+          <article class="project-card" data-category="frontend">
+            <h3>Portfolio Builder UI</h3>
+            <p>Drag-and-drop resume and portfolio page generator for freelancers.</p>
+            <pre><code>function renderTemplate(theme) {
+  return templates[theme] ?? templates.default;
+}</code></pre>
+            <p class="stack">TypeScript, Next.js, Tailwind</p>
+          </article>
+          <article class="project-card" data-category="backend">
+            <h3>Invoice API Service</h3>
+            <p>REST API with JWT auth, PDF invoice generation, and usage metrics.</p>
+            <pre><code>app.post("/invoices", auth, async (req, res) => {
+  const invoice = await service.create(req.body);
+  res.status(201).json(invoice);
+});</code></pre>
+            <p class="stack">Node.js, Express, PostgreSQL</p>
+          </article>
+          <article class="project-card" data-category="frontend">
+            <h3>Analytics Dashboard</h3>
+            <p>Interactive dashboard with live KPI updates and custom date ranges.</p>
+            <pre><code>const total = points.reduce((sum, p) => sum + p.value, 0);
+const avg = Math.round(total / points.length);</code></pre>
+            <p class="stack">React, Chart.js</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <div class="container card">
+        <h2>Skills</h2>
+        <ul class="skills-list">
+          <li>JavaScript (ES6+)</li>
+          <li>TypeScript</li>
+          <li>React</li>
+          <li>Next.js</li>
+          <li>Node.js</li>
+          <li>Express</li>
+          <li>PostgreSQL</li>
+          <li>MongoDB</li>
+          <li>Git & GitHub</li>
+          <li>Docker</li>
+          <li>REST APIs</li>
+          <li>CI/CD</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container card">
+        <h2>Recommendations</h2>
+        <div class="recommendations">
+          <blockquote>
+            "Excellent engineer with strong communication and clean architecture mindset."
+            <cite>- Product Manager, NovaApps</cite>
+          </blockquote>
+          <blockquote>
+            "Delivered our platform ahead of schedule and improved performance significantly."
+            <cite>- Founder, DevGrid</cite>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container card">
+        <h2>Contact</h2>
+        <p>Want to collaborate? Reach out through any of the channels below:</p>
+        <ul class="contact-list">
+          <li>Email: <a href="mailto:hello@example.com">hello@example.com</a></li>
+          <li>LinkedIn: <a href="https://www.linkedin.com" target="_blank" rel="noreferrer">linkedin.com/in/your-profile</a></li>
+          <li>GitHub: <a href="https://github.com" target="_blank" rel="noreferrer">github.com/your-username</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 Mohamed Karim - LinkedIn style code portfolio</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
